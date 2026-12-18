@@ -22,14 +22,14 @@ python -m unittest -v test_rectangle
 
 ## Как я проверил запуск
 
-Сначала я проверил workflow в репозитории четвёртой лабы. После отправки коммита [`831b1f1`](https://github.com/Sava78/LAB4-ISRPO/commit/831b1f1612032dfbd4f45f2ede1ac4a4664d3ca2) на вкладке **Actions** появились две задачи.
+Я отправил коммит [`ee7ba0c`](https://github.com/Sava78/LAB5-ISRPO/commit/ee7ba0cc45651531cc0aeaf084cb1db288bf92e2) в ветку `main` и открыл вкладку **Actions**. В первом запуске **LAB5 - Rectangle unit tests** появились две задачи.
 
 | Система | Python | Результат |
 | --- | --- | --- |
-| `ubuntu-latest` | 3.14.11 | [Прошли все 8 тестов](https://github.com/Sava78/LAB4-ISRPO/actions/runs/50314807867/job/155202008962) |
-| `windows-latest` | 3.14.11 | [Прошли все 8 тестов](https://github.com/Sava78/LAB4-ISRPO/actions/runs/50314807867/job/155202009588) |
+| `ubuntu-latest` | 3.14.11 | [Прошли все 8 тестов](https://github.com/Sava78/LAB5-ISRPO/actions/runs/50318477631/job/155214733449) |
+| `windows-latest` | 3.14.11 | [Прошли все 8 тестов](https://github.com/Sava78/LAB5-ISRPO/actions/runs/50318477631/job/155214732888) |
 
-У всего запуска статус **Success**. Если открыть задачу и развернуть шаг **Run unit tests**, в конце журнала будут строки `Ran 8 tests` и `OK`. Для подробных журналов нужно войти в GitHub. [Страница запуска](https://github.com/Sava78/LAB4-ISRPO/actions/runs/50314807867)
+У всего запуска статус **Success**. Если открыть задачу и развернуть шаг **Run unit tests**, в конце журнала будут строки `Ran 8 tests` и `OK`. Для подробных журналов нужно войти в GitHub. [Страница запуска](https://github.com/Sava78/LAB5-ISRPO/actions/runs/50318477631)
 
 ![Успешный запуск тестов на Ubuntu и Windows](workflow-results.jpg)
 
